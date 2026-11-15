@@ -16,3 +16,37 @@ Computer Science for Physics and Chemistry PW1 – Lab A
 **Tests:** all passing? yes
 **Conclusion:**
 - In this lab I learnt how to create a project environment, used Git and Github for version control and made a perfomance test. As result, I observed that NumPy works significantly faster than pure Python. Overall, I did not have any problems with this lab and I understood how version control, automated testing are used and how to compare the perfomance of different programs.
+
+## PW1 - Lab B: Data, Plotting and Automation
+Computer Science for Physics and Chemistry PW1 - Lab B
+**What the data showed:**
+- The number of remaining radioactive atoms decreased over time. Individual simulation runs showed random fluctuations, while their average followed a smoother decay curve.
+**Comparison with the analytical law:**
+- If your figure shows this agreement: the observed average closely followed the analytical law N(t) = N₀e⁻λt. Small differences between individual runs and the theoretical curve were consistent with the random nature of radioactive decay.
+**Snakemake pipeline:**
+- The Snakemake pipeline runs the simulation, averaging and plotting steps in the correct order and reruns affected steps when their inputs or scripts change.
+**Conclusion:**
+- In this lab I learnt how to analyse and plot simulation results and compare them with a theoretical prediction. I also learnt how Snakemake automates a workflow and keeps its outputs up to date.
+
+## PW2 - Lab A: Motion from Tracking Data
+Computer Science for Physics and Chemistry PW2 – Lab A
+**What I built:**
+- In this Lab I derived velocity and acceleration from given position data and vice versa, by integrating them got the original data. I have also made a figure where all the changes in these three parameters can be observed.
+**Conclusion:**
+- In this Lab I learned how to does derivation and integration in numpy works and what causes errors to appear. As a result, I observed that while derivating even small errors in measured data can be amplified and increase error. However, while integrating, vice versa, as it is a sum noisy parts are canceled out. Overall, I did not have any problems with this lab and I have done derivation, integration, comparison of obtained datas and built a plot.
+
+## PW3 - Lab A: Data, Distributions, Testing and Causation
+Computer Science for Physics and Chemistry PW3 – Lab A
+**What I built:**
+- In this Lab I learned how to work with data in csv file by using pandas and check how values are distributed:
+    The Q–Q plots suggested that age and thalach were approximately normal visually, while cholesterol and resting blood pressure showed clearer deviations. However, the Shapiro–Wilk test gave p < 0.05 for all four variables, so the null hypothesis of normality was rejected for each variable..
+
+- Correlation between patients' age and maximum heart rate:
+    Correlation between these two variables is -0.3. This is weak negative correlation, which means that thalach tends to decrease for older patients but again relationship is weak and it does not explain the thalach very well.
+
+- Correlation between malignancy and chemicals (finding the confounder):
+    At first the relationship between Chemicals and Malignancy was (Benzene: 0.384..; Cadmium: 0.879..;). At first glance, Cadmium seems the cause of high malignancy. This is false effect created by pollution. After restricting pollution (so they probably the same [40; 60]), we can observe how results changed (Benzene: 0.7016..; Cadmium: 0.315..). Cadmium correlation decreased, while Benzene stayed strong. That means the actual cause of high malignancy was Benzene (not Cadmium) and confounder was pollution_index variable. In all cases above p-value is less that 0.05 which means that the correlation is significant.
+**Conclusion:**
+- In this Lab I learned how to does derivation and integration in numpy works and what causes errors to appear. As a result, I observed that while derivating even small errors in measured data can be amplified and increase error. However, while integrating, vice versa, as it is a sum noisy parts are canceled out. Overall, I did not have any problems with this lab and I have done derivation, integration, comparison of obtained datas and built a plot.
+
+S ile baslayan bir test
