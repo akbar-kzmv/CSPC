@@ -27,13 +27,36 @@ Computer Science for Physics and Chemistry PW1 - Lab B
 - The Snakemake pipeline runs the simulation, averaging and plotting steps in the correct order and reruns affected steps when their inputs or scripts change.
 **Conclusion:**
 - In this lab I learnt how to analyse and plot simulation results and compare them with a theoretical prediction. I also learnt how Snakemake automates a workflow and keeps its outputs up to date.
-
+---
 ## PW2 - Lab A: Motion from Tracking Data
 Computer Science for Physics and Chemistry PW2 – Lab A
 **What I built:**
-- In this Lab I derived velocity and acceleration from given position data and vice versa, by integrating them got the original data. I have also made a figure where all the changes in these three parameters can be observed.
+- I calculated velocity and acceleration from measured position data using 'np.gradient'. Then, I integrated the acceleration to reconstruct velocity and position using SciPy’s 'cumulative_trapezoid'. I also created a figure showing position, velocity and acceleration over time.
+**Results:**
+- Mean acceleration: −8.58 m/s², compared with the theoretical value of −9.81 m/s².
+- Maximum difference between the measured and reconstructed positions: approximately 0.785 m.
+**Noise observation:**
+- Differentiation amplified small errors in the position measurements, making the calculated acceleration noisy. Integration allowed positive and negative noise contributions to partly cancel.
 **Conclusion:**
-- In this Lab I learned how to does derivation and integration in numpy works and what causes errors to appear. As a result, I observed that while derivating even small errors in measured data can be amplified and increase error. However, while integrating, vice versa, as it is a sum noisy parts are canceled out. Overall, I did not have any problems with this lab and I have done derivation, integration, comparison of obtained datas and built a plot.
+- In this lab I learned how numerical differentiation and integration work with measured data. The mean acceleration differed from the theoretical value, but integrating back reconstructed the measured position within approximately 0.785 m. This demonstrated how differentiation amplifies noise, while integration can reduce its effect.
+
+**## PW2 - Lab B: Optimization in Chemistry**
+Computer Science for Physics and Chemistry PW2 – Lab B
+**What I built:**
+- I compared gradient descent, Newton’s method and SLSQP on two functions. Then, I used optimization to fit a reaction rate, find a chemical equilibrium and locate a titration equivalence point.
+**Comparison of optimization methods:**
+- For f(x) = (x − 3)^2 + 1, all three methods found the minimum at x ≈ 3.
+- For g(x) = x^4 − 3x^2 + x + 5, gradient descent reached x ≈ −1.301 from x0 = 0 and x ≈ 1.131 from x0 = 2.
+- Newton’s method reached a maximum from x0 = 0 and a minimum from x0 = 2. This showed why I needed to check the second derivative after finding a stationary point.
+- SLSQP reached the minimum at x ≈ −1.301 from both starting points.
+**Chemistry results:**
+- Fitted reaction rate constant: k = [insert your printed value].
+- Equilibrium extent: x ≈ 0.664 with both Newton’s method and SLSQP.
+- Equilibrium amounts: H2 ≈ 0.336 mol, I2 ≈ 0.336 mol and HI ≈ 1.328 mol.
+- Titration equivalence point: [insert your printed value] mL.
+**Conclusion:**
+- In this lab I learnt that optimization results can depend on the starting point and the method. Newton’s method finds a stationary point, which can be a maximum, so checking the second derivative is important. I also used optimization to fit experimental data and find an equilibrium, and used the steepest part of a pH curve to locate the equivalence point.
+---
 
 ## PW3 - Lab A: Data, Distributions, Testing and Causation
 Computer Science for Physics and Chemistry PW3 – Lab A

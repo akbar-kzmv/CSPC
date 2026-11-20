@@ -1,0 +1,9 @@
+Duplicate rows removed: 25
+Clean rows: 1005
+Train rows: 804
+Test rows: 201
+K: 7
+Depth: 5
+Threshold: 0.9
+Split accuracy range: 0.049751
+Split accuracy standard deviation: 0.018509

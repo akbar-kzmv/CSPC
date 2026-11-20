@@ -1,0 +1,5 @@
+Raw PC1 variance ratio: 0.998091
+Components for 90%: 8
+PC1-PC2 variance: 0.554063
+Chosen k: 3
+Iterations: 4

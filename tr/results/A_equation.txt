@@ -1,0 +1,2 @@
+strength (MPa) = -23.389347 +0.116667 * cement +0.098066 * slag +0.084585 * ash -0.131391 * water +0.331480 * superplastic +0.015522 * coarse_agg +0.020649 * fine_agg +0.110642 * age
+Ingredient coefficients: MPa per (kg/m³); age coefficient: MPa/day.
