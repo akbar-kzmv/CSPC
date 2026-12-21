@@ -71,5 +71,38 @@ Computer Science for Physics and Chemistry PW3 – Lab A
     At first the relationship between Chemicals and Malignancy was (Benzene: 0.384..; Cadmium: 0.879..;). At first glance, Cadmium seems the cause of high malignancy. This is false effect created by pollution. After restricting pollution (so they probably the same [40; 60]), we can observe how results changed (Benzene: 0.7016..; Cadmium: 0.315..). Cadmium correlation decreased, while Benzene stayed strong. That means the actual cause of high malignancy was Benzene (not Cadmium) and confounder was pollution_index variable. In all cases above p-value is less that 0.05 which means that the correlation is significant.
 **Conclusion:**
 - In this Lab I learned how to does derivation and integration in numpy works and what causes errors to appear. As a result, I observed that while derivating even small errors in measured data can be amplified and increase error. However, while integrating, vice versa, as it is a sum noisy parts are canceled out. Overall, I did not have any problems with this lab and I have done derivation, integration, comparison of obtained datas and built a plot.
+---
 
-S ile baslayan bir test
+## PW4 - Lab A: Regression and Classification
+Computer Science for Physics and Chemistry PW4 – Lab A
+**What I built:**
+- I used the concrete dataset to predict compressive strength from the ingredients and age. I removed 25 duplicate rows and compared linear regression with polynomial regression.
+- I also used KNN and a decision tree to classify whether the concrete strength reached 40 MPa.
+
+**Regression results:**
+- Linear regression: test RMSE ≈ 11.19 MPa and test R² ≈ 0.58.
+- Degree-3 polynomial regression: test RMSE ≈ 5.96 MPa and test R² ≈ 0.88.
+- Degree 4 gave a very good result on training data but a very bad result on test data. This showed overfitting.
+
+**Classification results:**
+- Scaled KNN with 7 neighbours: test accuracy ≈ 83.6%.
+- Decision tree with maximum depth 5: test accuracy ≈ 84.6%.
+- When I increased the classification threshold, fewer weak mixes were incorrectly classified as strong. However, more genuinely strong mixes were also classified as weak.
+
+**Conclusion:**
+- In this lab I learnt how to compare regression and classification models using test data. I observed that a model can fit training data very well but still make poor predictions on new data. I also learnt why scaling is important for KNN and why accuracy alone does not show which type of mistake a model makes.
+
+## PW4 - Lab B: PCA, Clustering and Automation
+Computer Science for Physics and Chemistry PW4 – Lab B
+**What I built:**
+- I used PCA to examine the 13 measurements in the wine dataset and compared the results before and after scaling.
+- I used K-Means to group the wines without using their cultivar labels. After clustering, I compared the groups with the known cultivars.
+- I created a Snakemake workflow to run the data-fetching and both sessions.
+
+**Results:**
+- Without scaling, the first principal component was dominated by proline and explained about 99.8% of the variance.
+- After scaling, the first two principal components explained about 55.4% of the variance together. Eight components were needed to explain more than 90%.
+- I chose 3 clusters based on the elbow plot. Clustering with standardized measurements matched the known cultivars for 172 out of 178 wines (about 96.6%). With raw measurements, it matched 125 out of 178 wines (about 70.2%).
+
+**Conclusion:**
+- In this lab I learnt why measurements should be scaled when their numerical ranges are different. PCA helped me look at the data in fewer dimensions, and K-Means found groups without knowing the cultivars beforehand. I also used Snakemake to connect the steps and rerun the affected session when its input changes.

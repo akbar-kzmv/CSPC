@@ -24,12 +24,12 @@ def f_second(x):
 
 print("f(x) = (x - 3)^2 + 1, starting at x = 0")
 print(f"Gradient descent: {gradient_descent(f_prime, 0, 0.1):.6f}")
-print(f"Newton:           {newton(f_prime, 0, fprime=f_second):.6f}")
+print(f"Newton: {newton(f_prime, 0, fprime=f_second):.6f}")
 
 result = minimize(lambda values: f(values[0]), x0=[0.0], method="SLSQP")
 if not result.success:
     raise RuntimeError(result.message)
-print(f"SLSQP:            {result.x[0]:.6f}")
+print(f"SLSQP: {result.x[0]:.6f}")
 
 
 def g(x):
@@ -50,7 +50,7 @@ for start in (0.0, 2.0):
     newton_x = newton(g_prime, start, fprime=g_second)
     point_type = "minimum" if g_second(newton_x) > 0 else "maximum"
     print(
-        f"Newton:           x = {newton_x:.6f}, "
+        f"Newton: x = {newton_x:.6f}, "
         f"g(x) = {g(newton_x):.6f} ({point_type})"
     )
 
@@ -63,4 +63,4 @@ for start in (0.0, 2.0):
     if not result.success:
         raise RuntimeError(result.message)
     slsqp_x = result.x[0]
-    print(f"SLSQP:            x = {slsqp_x:.6f}, g(x) = {g(slsqp_x):.6f}")
+    print(f"SLSQP: x = {slsqp_x:.6f}, g(x) = {g(slsqp_x):.6f}")
