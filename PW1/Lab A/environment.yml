@@ -10,3 +10,4 @@ dependencies:
   - scikit-learn=1.9.1
   - pytest=9.1.1
   - snakemake
+  - ucimlrepo
